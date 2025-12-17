@@ -1,0 +1,13 @@
+# Real-time Audio Dependencies
+# Install these for enhanced real-time audio capabilities
+
+streamlit-webrtc>=0.47.1
+aiortc>=1.6.0
+aioice>=0.9.0
+websockets>=11.0.3
+numpy>=1.24.0
+av>=10.0.0
+
+# Optional dependencies for better audio processing
+pyaudio>=0.2.11
+sounddevice>=0.4.6

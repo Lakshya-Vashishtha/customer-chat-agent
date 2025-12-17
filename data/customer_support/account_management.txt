@@ -1,0 +1,57 @@
+Account Management Guide
+
+Manage your account easily through our website or mobile app for a personalized experience.
+
+Creating an Account:
+- Visit our website and click "Sign Up"
+- Provide email address and create secure password
+- Verify email address through confirmation link
+- Complete profile with shipping and billing information
+
+Account Features:
+- Order history and tracking
+- Saved payment methods and addresses
+- Wishlist and favorites management
+- Personalized product recommendations
+- Exclusive member deals and early access
+
+Profile Management:
+- Update personal information anytime
+- Manage multiple shipping addresses
+- Set communication preferences
+- Update password and security settings
+- Link social media accounts for easy login
+
+Order Management:
+- View all past and current orders
+- Track shipments in real-time
+- Initiate returns and exchanges
+- Reorder previous purchases with one click
+- Download invoices and receipts
+
+Privacy and Security:
+- Two-factor authentication available
+- Regular security monitoring
+- Data encryption and secure storage
+- Privacy settings customization
+- Account activity logs and alerts
+
+Subscription Management:
+- View and modify active subscriptions
+- Pause or cancel subscriptions
+- Update delivery frequency and preferences
+- Manage auto-renewal settings
+
+Loyalty Program:
+- Earn points with every purchase
+- Redeem points for discounts and free items
+- Track point balance and transaction history
+- Access to exclusive member events and sales
+
+Troubleshooting:
+- Forgot password: Use password reset function
+- Account locked: Contact customer service
+- Login issues: Clear browser cache and cookies
+- Mobile app problems: Update to latest version
+
+For account assistance, email accounts@company.com or use the help section in your account.

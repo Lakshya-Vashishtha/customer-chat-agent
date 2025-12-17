@@ -1,0 +1,54 @@
+Privacy Policy and Data Protection
+
+We are committed to protecting your privacy and personal information.
+
+Information We Collect:
+- Account information: Name, email, phone, addresses
+- Payment information: Securely encrypted payment details
+- Purchase history: Orders, preferences, and transaction records
+- Website usage: Browsing behavior, search queries, clicked links
+- Device information: IP address, browser type, operating system
+
+How We Use Your Information:
+- Process orders and provide customer service
+- Personalize your shopping experience and recommendations
+- Send order confirmations, shipping updates, and account information
+- Improve our website, products, and services
+- Comply with legal obligations and prevent fraud
+
+Information Sharing:
+- Service providers: Shipping, payment processing, customer service
+- Legal requirements: When required by law or to protect rights
+- Business transfers: In case of merger, acquisition, or sale
+- Your consent: When you explicitly agree to sharing
+
+Data Protection Measures:
+- Encryption of sensitive data in transit and at rest
+- Regular security audits and vulnerability assessments
+- Access controls and employee training on data protection
+- Secure data centers with physical and digital safeguards
+
+Your Privacy Rights:
+- Access your personal information we have collected
+- Request correction of inaccurate or incomplete data
+- Request deletion of your personal information
+- Opt-out of marketing communications at any time
+- Receive a copy of your data in a portable format
+
+Cookies and Tracking:
+- Essential cookies for website functionality
+- Analytics cookies to understand usage patterns
+- Marketing cookies for personalized advertising
+- Cookie preference management in account settings
+
+Children's Privacy:
+- We do not knowingly collect information from children under 13
+- Parent or guardian consent required for children's accounts
+- Special protections for minors' personal information
+
+International Data Transfers:
+- Data may be transferred to countries with different privacy laws
+- Appropriate safeguards in place for international transfers
+- EU users protected under applicable data protection regulations
+
+For privacy questions or to exercise your rights, email privacy@company.com.

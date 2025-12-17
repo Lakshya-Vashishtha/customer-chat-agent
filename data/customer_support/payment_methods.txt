@@ -1,0 +1,43 @@
+Payment Methods and Billing
+
+We accept multiple secure payment methods to make your shopping experience convenient.
+
+Accepted Payment Methods:
+- Credit Cards: Visa, MasterCard, American Express, Discover
+- Debit Cards: All major debit cards with Visa/MasterCard logos
+- Digital Wallets: PayPal, Apple Pay, Google Pay, Samsung Pay
+- Buy Now, Pay Later: Klarna, Afterpay, Affirm (for eligible purchases)
+- Gift Cards: Company gift cards and select third-party gift cards
+- Bank Transfers: Available for large orders over $1,000
+
+Payment Security:
+- All transactions are encrypted with SSL technology
+- PCI DSS compliant payment processing
+- Fraud detection and prevention systems
+- Secure tokenization of saved payment methods
+
+Billing Information:
+- Charges appear as "Company Name" on statements
+- Billing occurs when items ship, not when ordered
+- Pre-authorization may be placed when order is submitted
+- International orders may show currency conversion fees
+
+Payment Issues:
+- Declined payments: Check with your bank for authorization issues
+- Duplicate charges: Contact customer service immediately
+- Billing disputes: We'll work with you to resolve any discrepancies
+- Failed auto-pay: Update payment information in your account
+
+Recurring Payments:
+- Subscription services are billed automatically
+- Payment method updates automatically sync
+- Cancel recurring payments anytime in account settings
+- Email notifications sent before each billing cycle
+
+Business Accounts:
+- Net terms available for qualified business customers
+- Purchase orders accepted for B2B transactions
+- Invoice billing available with credit approval
+- Corporate credit accounts with spending limits
+
+For payment and billing questions, contact billing@company.com or call 1-800-BILLING.

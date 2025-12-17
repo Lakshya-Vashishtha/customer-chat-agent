@@ -1,0 +1,90 @@
+# 🧠 The Role of NLP in the Project
+
+Natural Language Processing (NLP) is a field of Artificial Intelligence (AI) that enables computers to understand, interpret, and generate human language.  
+In this project, NLP is applied at **three critical stages** of the audio pipeline:
+
+---
+
+## 🎙️ 1. Speech-to-Text (STT)
+
+This is the first NLP task.  
+The **`WhisperSTTService`** located in `src/stt/base_stt.py` takes the user's spoken audio and **transcribes it into written text**.  
+It listens to sounds and accurately converts them into words.
+
+---
+
+## 🧩 2. Natural Language Understanding & Generation (NLU/NLG)
+
+This is the **"brain"** of the system — where **RAG (Retrieval-Augmented Generation)** comes into play.  
+The **`CustomerSupportAgent`** in `src/llm/agent.py` performs the following:
+
+- Understands the user's intent from the transcribed text.  
+- Finds the most relevant information from the knowledge base.  
+- Generates a coherent and context-aware text response.
+
+---
+
+## 🔊 3. Text-to-Speech (TTS)
+
+This is the final NLP stage.  
+The **`EdgeTTSService`** in `src/tts/base_tts.py` takes the generated text response and **synthesizes it into natural-sounding human speech**, completing the conversational cycle.
+
+---
+
+# ⚙️ How Retrieval-Augmented Generation (RAG) Works
+
+RAG is the **most advanced** part of the agent’s intelligence.  
+It solves a key limitation of Large Language Models (LLMs): their tendency to **hallucinate** or provide **outdated information**, since they are trained only on static datasets.
+
+RAG ensures the LLM’s responses are:
+- **Accurate**
+- **Relevant**
+- **Grounded** in your **specific business documents**
+
+---
+
+## 🧱 Phase 1: Indexing the Knowledge Base *(Occurs once at startup)*
+
+This setup phase allows the agent to **read and memorize** your company's documents.
+
+### Steps:
+1. **Load Documents (`_load_documents`)**  
+   Reads all `.txt` files from the `data/customer_support/` directory.
+
+2. **Chunking**  
+   Large documents are divided using a `RecursiveCharacterTextSplitter` into **smaller, overlapping chunks** (≈1000 characters each) for efficient search.
+
+3. **Embedding**  
+   Each chunk is passed through the **OpenAI `text-embedding-ada-002` model**, converting it into a numerical vector (an *embedding*) that captures semantic meaning.
+
+4. **Store in Vector Database**  
+   These embeddings, along with metadata (e.g., file names), are stored in a **ChromaDB** vector database (`self.collection`), creating a **searchable index** of your entire knowledge base.
+
+---
+
+## 💬 Phase 2: Answering a Query *(Occurs every time a user asks a question)*
+
+This is the runtime phase where the agent leverages its indexed knowledge.
+
+### Step 1: Retrieve (`_rag_search` method)
+
+1. When a user asks something (e.g., _"What is your return policy?"_), the query text is also embedded using the same model.  
+2. The agent searches the **ChromaDB** database for the **top 3 text chunks** with vectors most similar to the query.  
+3. The database returns the most relevant text passages — this is the **Retrieval** step.
+
+### Step 2: Augment & Generate (`process_query` method)
+
+1. The agent combines:
+   - The **user’s question**, and  
+   - The **retrieved context** from the knowledge base.  
+2. It constructs an augmented prompt for the LLM (e.g., `gpt-3.5-turbo`), like this:
+
+   ```plaintext
+   You are a helpful customer support agent. Use the following context from our knowledge base to answer the customer's question...
+
+   Context from knowledge base:
+   [Here, the agent inserts the relevant text chunks retrieved from ChromaDB]
+
+   Customer question: What is your return policy?
+
+   Please provide a helpful, friendly response:

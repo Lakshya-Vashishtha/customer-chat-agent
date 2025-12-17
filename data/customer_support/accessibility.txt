@@ -1,0 +1,60 @@
+Accessibility and Accommodation Services
+
+We strive to make our products and services accessible to all customers.
+
+Website Accessibility:
+- Screen reader compatible design
+- Keyboard navigation support
+- High contrast mode available
+- Text size adjustment options
+- Alt text for all images and graphics
+
+Mobile App Accessibility:
+- VoiceOver and TalkBack support
+- Large text and button options
+- Voice command integration
+- Simplified navigation modes
+- Accessibility settings customization
+
+Customer Service Accommodations:
+- TTY/TDD phone support available
+- Sign language interpreters for video calls
+- Written communication options for phone support
+- Extended time for complex transactions
+- Flexible return and exchange policies
+
+Product Accessibility Features:
+- Large print user manuals available
+- Audio instructions and descriptions
+- Voice-activated control options
+- Tactile indicators and braille labeling
+- Assistive technology compatibility
+
+Delivery Accommodations:
+- Flexible delivery arrangements
+- In-home setup and installation services
+- Signature alternatives for delivery confirmation
+- Special handling for mobility equipment
+- Extended delivery windows when needed
+
+Store Accessibility:
+- Wheelchair accessible entrances and aisles
+- Accessible parking spaces available
+- Assistance with shopping and product selection
+- Quiet hours for sensory-sensitive customers
+- Service animal welcoming policy
+
+Communication Preferences:
+- Multiple format options: email, text, phone, mail
+- Language interpretation services
+- Visual and audio notification options
+- Emergency contact protocols
+- Preferred communication time settings
+
+Assistive Technology Support:
+- Compatibility testing with common assistive devices
+- Setup assistance for accessibility features
+- Training resources for assistive technology users
+- Dedicated support team for accessibility questions
+
+For accessibility assistance, email accessibility@company.com or call our dedicated accessibility line.
